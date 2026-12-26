@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="e2e suite" parallel="methods" thread-count="4">
+
+	<test name="Login Tests">
+	    <parameter name="browser" value="${browser}"></parameter>
+	    <parameter name="is_headless" value="${is_headless}"></parameter>
+	    <parameter name="is_lambda_Test" value="${is_lambda_Test}"></parameter>
+		<classes>
+			<class name="tests.Test01_Valid_Login_Test" />
+		</classes>
+	</test>
+
+</suite>

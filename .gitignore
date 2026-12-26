@@ -1,0 +1,6 @@
+*.log
+logs/
+test-output/
+reports/
+screenshots/
+target/
