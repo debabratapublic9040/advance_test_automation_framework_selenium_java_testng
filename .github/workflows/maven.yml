@@ -76,6 +76,31 @@ jobs:
           if-no-files-found: warn
           retention-days: 14
 
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: screenshots/
+          if-no-files-found: ignore
+          retention-days: 14
+
       - name: Test execution status
         if: always()
         run: echo "Test execution finished; check Maven result and uploaded reports."
+
+      - name: Copy report to gh-pages folder
+        if: always() && github.event_name != 'pull_request' && hashFiles('reports/*.html') != ''
+        run: |
+          mkdir -p public/extent-reports/screenshots
+          cp reports/*.html public/extent-reports/
+          if [ -d screenshots ]; then cp -R screenshots/. public/extent-reports/screenshots/; fi
+          ls -R public/extent-reports
+
+      - name: Deploy report to GitHub Pages
+        if: always() && github.event_name != 'pull_request' && hashFiles('reports/*.html') != ''
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: public/extent-reports
+          token: ${{ secrets.PAT_PUBLISHHTMLREPORT }}
+          clean: true

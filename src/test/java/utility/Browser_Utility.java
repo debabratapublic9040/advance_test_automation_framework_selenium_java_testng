@@ -191,7 +191,7 @@ public abstract class Browser_Utility {
 
 	public String take_screenshot(String name) {
 
-		String path = System.getProperty("user.dir") + "//screenshots//" + name + "_"
+		String path ="./screenshots/" + name + "_"
 				+ Date_Time_Stamp_Utility.get_timestamp() + ".png";
 		File target_file = new File(path);
 		TakesScreenshot screenshot = (TakesScreenshot) driver.get();
