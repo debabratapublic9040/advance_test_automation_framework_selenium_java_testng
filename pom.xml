@@ -5,8 +5,8 @@
 
 	<modelVersion>4.0.0</modelVersion>
 
-	<groupId>advance_test_automation_framework</groupId>
-	<artifactId>advance_test_automation_framework</artifactId>
+	<groupId>advance_test_automation_framework_selenium_java_testng</groupId>
+	<artifactId>advance_test_automation_framework_selenium_java_testng</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 
 	<build>

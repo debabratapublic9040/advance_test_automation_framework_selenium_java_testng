@@ -44,7 +44,7 @@ Browser drivers are resolved automatically by Selenium Manager.
 ## Project structure
 
 ```
-advance_test_automation_framework/
+advance_test_automation_framework_selenium_java_testng/
 ├── config/
 │   ├── config.json              # URL, user and retry count per environment
 │   └── QA/DEV/UAT/PROD.config   # Properties files (only QA is filled in)
