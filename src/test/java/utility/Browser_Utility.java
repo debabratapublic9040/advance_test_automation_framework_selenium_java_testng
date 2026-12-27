@@ -49,8 +49,8 @@ public abstract class Browser_Utility {
 			if (is_head_less == true) 
 			{
 				ChromeOptions chrome_options=new ChromeOptions();
-				chrome_options.addArguments("--Headless=old");
-				chrome_options.addArguments("--Window-size=1920,1080");
+				chrome_options.addArguments("--headless=new");
+				chrome_options.addArguments("--window-size=1920,1080");
 				driver.set(new ChromeDriver(chrome_options));
 			} 
 			else 
@@ -67,7 +67,7 @@ public abstract class Browser_Utility {
 			if (is_head_less == true) 
 			{
 				EdgeOptions edge_options=new EdgeOptions();
-				edge_options.addArguments("--Headless=old");
+				edge_options.addArguments("--headless=new");
 				driver.set(new EdgeDriver(edge_options));
 			} 
 			else 
@@ -84,7 +84,7 @@ public abstract class Browser_Utility {
 			if (is_head_less == true) 
 			{
 				FirefoxOptions firefox_options=new FirefoxOptions();
-				firefox_options.addArguments("--Headless=old");
+				firefox_options.addArguments("-headless");
 				driver.set(new FirefoxDriver(firefox_options));
 			} 
 			else 
